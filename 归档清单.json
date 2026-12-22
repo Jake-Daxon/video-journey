@@ -1,0 +1,112 @@
+[
+  {
+    "path": "2026/09-第一次AIGC视频尝试/video.mp4",
+    "original_file": "1第一次败.mp4",
+    "bytes": 4828600,
+    "duration_seconds": 24.0,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "24/1",
+    "audio": true
+  },
+  {
+    "path": "2026/10-爨境共生CG/files/最后.mp4",
+    "original_file": "2动画cg'\\最后.mp4",
+    "bytes": 13738872,
+    "duration_seconds": 63.971,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/10-爨境共生CG/files/CG1.mp4",
+    "original_file": "2动画cg'\\CG1.mp4",
+    "bytes": 8851315,
+    "duration_seconds": 40.217,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/10-爨境共生CG/files/CG2.mp4",
+    "original_file": "2动画cg'\\CG2.mp4",
+    "bytes": 5683713,
+    "duration_seconds": 25.472,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/10-爨境共生CG/files/CG3.mp4",
+    "original_file": "2动画cg'\\CG3.mp4",
+    "bytes": 7001176,
+    "duration_seconds": 33.947,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/10-爨境共生CG/files/CG大开幕.mp4",
+    "original_file": "2动画cg'\\CG大开幕.mp4",
+    "bytes": 8189608,
+    "duration_seconds": 36.989,
+    "width": 1280,
+    "height": 712,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/11-撤销以后/video.mp4",
+    "original_file": "3撤销以后.mp4",
+    "bytes": 24292383,
+    "duration_seconds": 122.555,
+    "width": 864,
+    "height": 480,
+    "frame_rate": "24/1",
+    "audio": true
+  },
+  {
+    "path": "2026/11-问天/video.mp4",
+    "original_file": "4问天.mp4",
+    "bytes": 11966111,
+    "duration_seconds": 80.292,
+    "width": 840,
+    "height": 480,
+    "frame_rate": "24/1",
+    "audio": true
+  },
+  {
+    "path": "2026/12-土豆日记/video.mp4",
+    "original_file": "5土豆日记.mp4",
+    "bytes": 40046945,
+    "duration_seconds": 209.769,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/12-未/video.mp4",
+    "original_file": "6未.mp4",
+    "bytes": 43493186,
+    "duration_seconds": 225.977,
+    "width": 1260,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  },
+  {
+    "path": "2026/12-只有一步/video.mp4",
+    "original_file": "7只有一步.mp4",
+    "bytes": 21148224,
+    "duration_seconds": 99.358,
+    "width": 1278,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true
+  }
+]
