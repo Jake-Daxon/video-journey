@@ -3,3 +3,8 @@ Thumbs.db
 Desktop.ini
 *.part.mp4
 *.log
+__pycache__/
+*.py[cod]
+.venv/
+*.tmp
+*.pending.mp4

@@ -1,21 +1,32 @@
+<!-- Generated from catalog.json. Run python scripts/build_readmes.py after editing the catalog. -->
+
 # 第一次 AIGC 视频尝试
 
-2026 年 · 约 9 月末 — 10 月初
+**约 2026 年 · 9 月末 — 10 月初** · `初次尝试`
 
-![第一次 AIGC 视频尝试视频封面](cover.jpg)
+<img src="cover.jpg" width="720" alt="第一次 AIGC 视频尝试封面">
 
-[下载视频](video.mp4?raw=1)
+使用 MiniMax H3 完成的第一支 AIGC 视频。
 
-0 分 24 秒 · 1260 × 720 · 4.6 MiB
+[下载完整视频 · 00:24 · 4.6 MiB](video.mp4?raw=1)
 
-## 简介与记录
+<details>
+<summary>展开 4 秒动态预览（静音）</summary>
 
-使用 MiniMax H3 完成的首支 AIGC 视频。当时还不熟悉人物一致性和完整制作流程，成片存在不少问题，保留了最初的制作状态。
+<img src="preview.gif" width="480" alt="第一次 AIGC 视频尝试的静音动态预览">
 
-使用工具：MiniMax H3。
+</details>
+
+## 创作记录
+
+当时还不熟悉人物一致性和完整制作流程，作品保留了最初的制作状态。
+
+| 制作信息 | 记录 |
+|---|---|
+| 工具 | MiniMax H3 |
 
 ---
 
-日期为回溯估计，可随时修正。仓库存放压缩版视频。
+日期为回溯估计；仓库存放压缩存档版。
 
-[← 返回作品时间线](../../README.md)
+[← 返回创作时间线](../../README.md)

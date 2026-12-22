@@ -1,19 +1,33 @@
+<!-- Generated from catalog.json. Run python scripts/build_readmes.py after editing the catalog. -->
+
 # 只有一步
 
-2026 年 · 约 12 月中下旬
+**约 2026 年 · 12 月中下旬** · `动画短片`
 
-![只有一步视频封面](cover.jpg)
+<img src="cover.jpg" width="720" alt="只有一步封面">
 
-[下载视频](video.mp4?raw=1)
+结合传统戏曲元素与现代场景的手绘动画风格短片。
 
-1 分 39 秒 · 1278 × 720 · 20.2 MiB
+[下载完整视频 · 01:39 · 20.2 MiB](video.mp4?raw=1)
 
-## 简介与记录
+<details>
+<summary>展开 4 秒动态预览（静音）</summary>
 
-结合传统戏曲元素与现代场景的手绘动画风格短片。使用黑客松提供的 100 元算力额度，通过 keling 4.0 制作，是首次在 MiniMax H3 之外使用闭源视频模型完成整部作品。
+<img src="preview.gif" width="480" alt="只有一步的静音动态预览">
+
+</details>
+
+## 创作记录
+
+首次在 MiniMax H3 之外，使用闭源视频模型完成整部作品。
+
+| 制作信息 | 记录 |
+|---|---|
+| 视频模型 | keling 4.0 |
+| 算力支持 | 黑客松提供的 100 元算力额度 |
 
 ---
 
-日期为回溯估计，可随时修正。仓库存放压缩版视频。
+日期为回溯估计；仓库存放压缩存档版。
 
-[← 返回作品时间线](../../README.md)
+[← 返回创作时间线](../../README.md)

@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "title": "视频作品与创作记录",
+  "repository": "Jake-Daxon/video-journey",
+  "works": [
+    {
+      "title": "第一次 AIGC 视频尝试",
+      "folder": "2026/09-第一次AIGC视频尝试",
+      "category": "初次尝试",
+      "description": "使用 MiniMax H3 完成的第一支 AIGC 视频。",
+      "note": "当时还不熟悉人物一致性和完整制作流程，作品保留了最初的制作状态。",
+      "milestone": "首次完成 AIGC 视频",
+      "facts": [
+        [
+          "工具",
+          "MiniMax H3"
+        ]
+      ],
+      "id": "first-work",
+      "date": {
+        "year": 2026,
+        "month": 9,
+        "label": "9 月末 — 10 月初",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 8,
+          "preview_at": 8,
+          "preview_seconds": 4,
+          "duration_seconds": 24.0,
+          "bytes": 4828600,
+          "width": 1260,
+          "height": 720,
+          "fps": "24/1"
+        }
+      ]
+    },
+    {
+      "title": "爨境共生 · 游戏 CG",
+      "folder": "2026/10-爨境共生CG",
+      "category": "游戏项目",
+      "description": "用于游戏《爨境共生》的开场、章节与结尾 CG。",
+      "note": "首次把 AIGC 视频用于具体游戏项目，让成片承担剧情衔接任务。",
+      "milestone": "首次用于实际游戏项目",
+      "facts": [],
+      "project_url": "https://github.com/galaxysmallball-png/cuan-jing-gong-sheng",
+      "id": "animation-cg",
+      "date": {
+        "year": 2026,
+        "month": 10,
+        "label": "10 月中下旬",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "opening",
+          "label": "开场 CG",
+          "file": "files/CG大开幕.mp4",
+          "poster": "previews/opening.jpg",
+          "preview": "previews/opening.gif",
+          "poster_at": 21,
+          "preview_at": 19,
+          "preview_seconds": 4,
+          "duration_seconds": 36.989002,
+          "bytes": 21838148,
+          "width": 1280,
+          "height": 712,
+          "fps": "30/1"
+        },
+        {
+          "id": "chapter-1",
+          "label": "第一章 CG",
+          "file": "files/CG1.mp4",
+          "poster": "previews/chapter-1.jpg",
+          "preview": "previews/chapter-1.gif",
+          "poster_at": 32,
+          "preview_at": 31,
+          "preview_seconds": 4,
+          "duration_seconds": 40.217007,
+          "bytes": 23600319,
+          "width": 1260,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "id": "chapter-2",
+          "label": "第二章 CG",
+          "file": "files/CG2.mp4",
+          "poster": "previews/chapter-2.jpg",
+          "preview": "previews/chapter-2.gif",
+          "poster_at": 14,
+          "preview_at": 12,
+          "preview_seconds": 4,
+          "duration_seconds": 25.471995,
+          "bytes": 15191216,
+          "width": 1260,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "id": "chapter-3",
+          "label": "第三章 CG",
+          "file": "files/CG3.mp4",
+          "poster": "previews/chapter-3.jpg",
+          "preview": "previews/chapter-3.gif",
+          "poster_at": 11,
+          "preview_at": 10,
+          "preview_seconds": 4,
+          "duration_seconds": 33.947007,
+          "bytes": 18033716,
+          "width": 1260,
+          "height": 720,
+          "fps": "30/1"
+        },
+        {
+          "id": "ending",
+          "label": "结尾 CG",
+          "file": "files/最后.mp4",
+          "poster": "previews/ending.jpg",
+          "preview": "previews/ending.gif",
+          "poster_at": 22,
+          "preview_at": 23,
+          "preview_seconds": 4,
+          "duration_seconds": 63.970975,
+          "bytes": 35695482,
+          "width": 1260,
+          "height": 720,
+          "fps": "30/1"
+        }
+      ]
+    },
+    {
+      "title": "撤销以后",
+      "folder": "2026/11-撤销以后",
+      "category": "参赛初稿",
+      "description": "为“计挑”AIGC 创意赛道制作的第一版作品，围绕“新质，新生”主题展开。",
+      "note": "团队后来选择提交《问天》。本片未最终参赛，对此仍留有遗憾。",
+      "milestone": "一次参赛创作的首版方案",
+      "facts": [
+        [
+          "比赛",
+          "“计挑”AIGC 创意赛道"
+        ],
+        [
+          "主题",
+          "新质，新生"
+        ],
+        [
+          "阶段",
+          "未最终提交的第一版"
+        ]
+      ],
+      "related": "ask-the-sky",
+      "related_label": "同一次比赛最终提交的作品",
+      "id": "after-undo",
+      "date": {
+        "year": 2026,
+        "month": 11,
+        "label": "11 月初",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 0.5,
+          "preview_at": 1,
+          "preview_seconds": 4,
+          "duration_seconds": 122.555011,
+          "bytes": 24292383,
+          "width": 864,
+          "height": 480,
+          "fps": "24/1"
+        }
+      ]
+    },
+    {
+      "title": "问天",
+      "folder": "2026/11-问天",
+      "category": "参赛作品",
+      "description": "“计挑”AIGC 创意赛道的最终参赛作品，获得国一。",
+      "note": "根据组员建议，团队选择了更贴合“新质，新生”主题的这一方案。",
+      "milestone": "最终参赛作品，获得国一",
+      "facts": [
+        [
+          "比赛",
+          "“计挑”AIGC 创意赛道"
+        ],
+        [
+          "主题",
+          "新质，新生"
+        ],
+        [
+          "结果",
+          "国一"
+        ]
+      ],
+      "related": "after-undo",
+      "related_label": "同一次参赛创作的第一版",
+      "id": "ask-the-sky",
+      "date": {
+        "year": 2026,
+        "month": 11,
+        "label": "11 月中旬",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 46,
+          "preview_at": 5,
+          "preview_seconds": 4,
+          "duration_seconds": 80.291667,
+          "bytes": 11966111,
+          "width": 840,
+          "height": 480,
+          "fps": "24/1"
+        }
+      ]
+    },
+    {
+      "title": "土豆日记",
+      "folder": "2026/12-土豆日记",
+      "category": "科普短片",
+      "description": "用拟人化土豆讲解日晒、变绿与储存相关知识的科普短片。",
+      "note": "为朋友的一项作业制作，一晚及次日上午完成。首次尝试科普题材，也实践了此前想做的定格动画风格。",
+      "milestone": "首次科普，尝试定格动画风格",
+      "facts": [
+        [
+          "背景",
+          "朋友的一项作业"
+        ],
+        [
+          "周期",
+          "一晚及次日上午"
+        ],
+        [
+          "形式",
+          "科普 / 定格动画风格"
+        ]
+      ],
+      "id": "potato-diary",
+      "date": {
+        "year": 2026,
+        "month": 12,
+        "label": "12 月初",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 50,
+          "preview_at": 47,
+          "preview_seconds": 4,
+          "duration_seconds": 209.769002,
+          "bytes": 40046945,
+          "width": 1260,
+          "height": 720,
+          "fps": "30/1"
+        }
+      ]
+    },
+    {
+      "title": "未",
+      "folder": "2026/12-未",
+      "category": "参赛短片",
+      "description": "以丝绸之路为题材，结合古今场景与第一人称镜头展开行旅故事。",
+      "note": "制作过程中初步尝试了闭源视频模型。",
+      "milestone": "租用 5090，初步尝试闭源视频模型",
+      "facts": [
+        [
+          "显卡",
+          "租用 5090"
+        ],
+        [
+          "租用费用",
+          "75 元，实际支出"
+        ],
+        [
+          "音频",
+          "sdaudio，根据画面生成配套音频"
+        ]
+      ],
+      "id": "not-yet",
+      "date": {
+        "year": 2026,
+        "month": 12,
+        "label": "12 月上中旬",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 50,
+          "preview_at": 66,
+          "preview_seconds": 4,
+          "duration_seconds": 225.977007,
+          "bytes": 75184347,
+          "width": 1260,
+          "height": 720,
+          "fps": "30/1"
+        }
+      ]
+    },
+    {
+      "title": "只有一步",
+      "folder": "2026/12-只有一步",
+      "category": "动画短片",
+      "description": "结合传统戏曲元素与现代场景的手绘动画风格短片。",
+      "note": "首次在 MiniMax H3 之外，使用闭源视频模型完成整部作品。",
+      "milestone": "首次独立于 MiniMax H3 完成闭源模型作品",
+      "facts": [
+        [
+          "视频模型",
+          "keling 4.0"
+        ],
+        [
+          "算力支持",
+          "黑客松提供的 100 元算力额度"
+        ]
+      ],
+      "id": "one-step",
+      "date": {
+        "year": 2026,
+        "month": 12,
+        "label": "12 月中下旬",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 13,
+          "preview_at": 10,
+          "preview_seconds": 4,
+          "duration_seconds": 99.358186,
+          "bytes": 21148224,
+          "width": 1278,
+          "height": 720,
+          "fps": "30/1"
+        }
+      ]
+    }
+  ]
+}
