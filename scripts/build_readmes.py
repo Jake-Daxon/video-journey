@@ -41,7 +41,8 @@ def render(data):
             home+=f'**约 {w["date"]["label"]}** · `{w["category"]}`'
             home+=f' · {clock(first["duration_seconds"])}\n\n' if len(clips)==1 else ' · 1 段开场 + 4 段章节／结尾 CG\n\n'
             home+=image(folder+'/'+w['cover'],w['title'],href=folder+'/README.md')+'\n'
-            home+=w['milestone']+'。\n\n'
+            home+=w['description']+'\n\n'
+            home+='**创作记录**：'+w['milestone']+'。\n\n'
             if len(clips)==1:
                 home+=f'[介绍与记录]({url(folder)}/README.md) · [动态预览（静音）]({url(folder+"/"+first["preview"])}) · '+download(first,folder+'/')+'\n'
             else:
@@ -51,7 +52,7 @@ def render(data):
     for w in works:
         folder=safe_folder(w['folder']);clips=w['clips']
         text=head+f'# {w["title"]}\n\n**约 {w["date"]["year"]} 年 · {w["date"]["label"]}** · `{w["category"]}`\n\n'
-        text+=image(w['cover'],w['title'])+'\n'+w['description']+'\n\n'
+        text+=image(w['cover'],w['title'])+'\n## 作品介绍\n\n'+w['description']+'\n\n'
         if len(clips)==1:
             text+=download(clips[0])+'\n\n'+foldout(clips[0]['preview'],w['title'],clips[0].get('preview_seconds',4))+'\n'
         else:
@@ -68,6 +69,7 @@ def render(data):
         if len(clips)>1:
             for clip in clips:
                 text+=f'\n## {clip["label"]}\n\n'+image(clip['poster'],clip['label'])+'\n'
+                if clip.get('description'):text+=clip['description']+'\n\n'
                 text+=f'原文件：`{Path(clip["file"]).name}`\n\n'+download(clip)+'\n\n'+foldout(clip['preview'],clip['label'],clip.get('preview_seconds',4))
         text+='\n---\n\n日期为回溯估计；仓库存放压缩存档版。\n\n[← 返回创作时间线](../../README.md)\n'
         result[folder/'README.md']=text

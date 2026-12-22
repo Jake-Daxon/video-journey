@@ -13,6 +13,9 @@ def main():
     assert dates==sorted(dates), 'Catalog must follow chronological order.'
     indexed=set();previews=[]
     for w in works:
+        assert isinstance(w.get('description'),str) and w['description'].strip(), 'Missing work introduction.'
+        assert isinstance(w.get('note'),str) and w['note'].strip(), 'Missing creation record.'
+        if len(w['clips'])>1:assert all(c.get('description','').strip() for c in w['clips']), 'Missing clip introduction.'
         folder=safe_folder(w['folder'])
         assert folder.is_dir() and (folder/w['cover']).is_file(), w['id']
         if w.get('related'):assert w['related'] in ids

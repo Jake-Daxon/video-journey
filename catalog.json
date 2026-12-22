@@ -7,7 +7,7 @@
       "title": "第一次 AIGC 视频尝试",
       "folder": "2026/09-第一次AIGC视频尝试",
       "category": "初次尝试",
-      "description": "使用 MiniMax H3 完成的第一支 AIGC 视频。",
+      "description": "女生坐在教室窗边画画，男生走近，递来一瓶水。一个围绕画本、课桌和同学互动展开的校园片段。",
       "note": "当时还不熟悉人物一致性和完整制作流程。虽然成片有不少问题，但作为第一次完成的 AIGC 视频，仍然很有纪念意义，因此保留了下来。",
       "milestone": "首次完成 AIGC 视频",
       "facts": [
@@ -46,7 +46,7 @@
       "title": "爨境共生 · 游戏 CG",
       "folder": "2026/10-爨境共生CG",
       "category": "游戏项目",
-      "description": "用于游戏《爨境共生》的开场、章节与结尾 CG。",
+      "description": "围绕一块古碑展开的游戏剧情 CG，以山村、夜行、运碑与立碑等场景衔接故事，结尾呈现古代人物与现代学生在碑前相望的画面。",
       "note": "首次把 AIGC 视频用于具体游戏项目，让成片承担剧情衔接任务。",
       "milestone": "首次用于实际游戏项目",
       "facts": [],
@@ -63,6 +63,7 @@
         {
           "id": "opening",
           "label": "开场 CG",
+          "description": "从山水与古碑的画面展开，穿插村落耕作、赶路与风雪中的行旅，介绍游戏的故事背景。",
           "file": "files/CG大开幕.mp4",
           "poster": "previews/opening.jpg",
           "preview": "previews/opening.gif",
@@ -78,6 +79,7 @@
         {
           "id": "chapter-1",
           "label": "第一章 CG",
+          "description": "从田间挖掘的场景开始，几位人物相继登场，沿山路汇合并走向山中院落。",
           "file": "files/CG1.mp4",
           "poster": "previews/chapter-1.jpg",
           "preview": "previews/chapter-1.gif",
@@ -93,6 +95,7 @@
         {
           "id": "chapter-2",
           "label": "第二章 CG",
+          "description": "一行人合力抬着石碑在夜色中赶路，来到被洪水冲断的桥边。",
           "file": "files/CG2.mp4",
           "poster": "previews/chapter-2.jpg",
           "preview": "previews/chapter-2.gif",
@@ -108,6 +111,7 @@
         {
           "id": "chapter-3",
           "label": "第三章 CG",
+          "description": "众人将石碑抬进院落，合力扶正安放，随后围在碑前，手中的灯火照亮碑面。",
           "file": "files/CG3.mp4",
           "poster": "previews/chapter-3.jpg",
           "preview": "previews/chapter-3.gif",
@@ -123,6 +127,7 @@
         {
           "id": "ending",
           "label": "结尾 CG",
+          "description": "古代人物与现代学生在石碑两侧相望，随后以村落、山川与地图画面收束故事。",
           "file": "files/最后.mp4",
           "poster": "previews/ending.jpg",
           "preview": "previews/ending.gif",
@@ -141,7 +146,7 @@
       "title": "撤销以后",
       "folder": "2026/11-撤销以后",
       "category": "参赛初稿",
-      "description": "为“计挑”AIGC 创意赛道制作的第一版作品，围绕“新质，新生”主题展开。",
+      "description": "在未来城市中，一位装着机械翼的年轻人不断尝试飞行与时间回溯。回溯留下的水晶痕迹，逐渐成为连接楼宇的桥梁。",
       "note": "团队后来选择提交《问天》。本片未最终参赛，对此仍留有遗憾。",
       "milestone": "一次参赛创作的首版方案",
       "facts": [
@@ -190,7 +195,7 @@
       "title": "问天",
       "folder": "2026/11-问天",
       "category": "参赛作品",
-      "description": "“计挑”AIGC 创意赛道的最终参赛作品，获得国一。",
+      "description": "以手绘动画串联远古观星、屈原书写《天问》与当代航天场景，画面从星空与竹简转向控制台、火箭和卫星。",
       "note": "根据组员建议，团队选择了更贴合“新质，新生”主题的这一方案。",
       "milestone": "最终参赛作品，获得国一",
       "facts": [
@@ -239,7 +244,7 @@
       "title": "土豆日记",
       "folder": "2026/12-土豆日记",
       "category": "科普短片",
-      "description": "用拟人化土豆讲解日晒、变绿与储存相关知识的科普短片。",
+      "description": "一颗躺在躺椅上晒太阳的土豆发现自己变绿了。短片以定格动画风格，介绍变绿现象、龙葵素与日常储存的相关知识。",
       "note": "为朋友的一项作业制作，一晚及次日上午完成。首次尝试科普题材，也实践了此前想做的定格动画风格。",
       "milestone": "首次科普，尝试定格动画风格",
       "facts": [
@@ -286,7 +291,7 @@
       "title": "未",
       "folder": "2026/12-未",
       "category": "参赛短片",
-      "description": "以丝绸之路为题材，结合古今场景与第一人称镜头展开行旅故事。",
+      "description": "古代商队穿越荒漠、风沙与河流的旅程，与现代工作室和展览中的场景交错展开。影片结合第一人称镜头，呈现一段丝路行旅。",
       "note": "制作过程中初步尝试了闭源视频模型。",
       "milestone": "租用 5090，初步尝试闭源视频模型",
       "facts": [
@@ -333,7 +338,7 @@
       "title": "只有一步",
       "folder": "2026/12-只有一步",
       "category": "动画短片",
-      "description": "结合传统戏曲元素与现代场景的手绘动画风格短片。",
+      "description": "一位红裙女孩与穆桂英的戏曲形象相遇，穿过地铁与街巷，走近戏台并戴上戏冠。全片以红蓝线条和手绘转场连接现代生活与戏曲场景。",
       "note": "首次在 MiniMax H3 之外，使用闭源视频模型完成整部作品。",
       "milestone": "首次独立于 MiniMax H3 完成闭源模型作品",
       "facts": [
