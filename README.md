@@ -1,6 +1,6 @@
 # 视频作品与创作记录
 
-按创作时间整理视频作品、过程版本和相关记录。
+按创作时间整理视频作品及相关记录。视频可通过下方下载链接获取，下载后在本地播放。
 
 ## 创作时间线
 
@@ -11,8 +11,8 @@
 | 2026 年 11 月初 | [撤销以后](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md) | “计挑”参赛第一版，未最终提交 |
 | 2026 年 11 月中旬 | [问天](2026/11-%E9%97%AE%E5%A4%A9/README.md) | 调整参赛方向后的最终作品，获得国一 |
 | 2026 年 12 月初 | [土豆日记](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md) | 首次科普视频，开始尝试定格动画；一晚加一早上完成 |
-| 2026 年 12 月上中旬 | [未](2026/12-%E6%9C%AA/README.md) | 丝绸之路主题参赛短片，以古今场景和第一人称视角组织叙事 |
-| 2026 年 12 月中下旬 | [只有一步](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md) | 待交流补充 |
+| 2026 年 12 月上中旬 | [未](2026/12-%E6%9C%AA/README.md) | 丝绸之路题材的参赛短片 |
+| 2026 年 12 月中下旬 | [只有一步](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md) | 手绘动画风格，融入传统戏曲元素 |
 
 ## 作品
 
@@ -20,16 +20,16 @@
 
 | 封面 | 作品 |
 |---|---|
-| <a href="2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md"><img src="2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/cover.jpg" width="240" alt="只有一步封面"></a> | **[只有一步](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md)**<br>约 12 月中下旬<br>1 分 39 秒<br>[创作记录](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md) · [打开视频](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/video.mp4) · [下载](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/video.mp4?raw=1) |
-| <a href="2026/12-%E6%9C%AA/README.md"><img src="2026/12-%E6%9C%AA/cover.jpg" width="240" alt="未封面"></a> | **[未](2026/12-%E6%9C%AA/README.md)**<br>约 12 月上中旬<br>3 分 45 秒<br>[创作记录](2026/12-%E6%9C%AA/README.md) · [打开视频](2026/12-%E6%9C%AA/video.mp4) · [下载](2026/12-%E6%9C%AA/video.mp4?raw=1) |
-| <a href="2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md"><img src="2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/cover.jpg" width="240" alt="土豆日记封面"></a> | **[土豆日记](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md)**<br>约 12 月初<br>3 分 29 秒<br>[创作记录](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md) · [打开视频](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/video.mp4) · [下载](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/video.mp4?raw=1) |
+| <a href="2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md"><img src="2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/cover.jpg" width="240" alt="只有一步封面"></a> | **[只有一步](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md)**<br>约 12 月中下旬<br>1 分 39 秒<br>[简介与记录](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/README.md) · [下载视频](2026/12-%E5%8F%AA%E6%9C%89%E4%B8%80%E6%AD%A5/video.mp4?raw=1) |
+| <a href="2026/12-%E6%9C%AA/README.md"><img src="2026/12-%E6%9C%AA/cover.jpg" width="240" alt="未封面"></a> | **[未](2026/12-%E6%9C%AA/README.md)**<br>约 12 月上中旬<br>3 分 45 秒<br>[简介与记录](2026/12-%E6%9C%AA/README.md) · [下载视频](2026/12-%E6%9C%AA/video.mp4?raw=1) |
+| <a href="2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md"><img src="2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/cover.jpg" width="240" alt="土豆日记封面"></a> | **[土豆日记](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md)**<br>约 12 月初<br>3 分 29 秒<br>[简介与记录](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/README.md) · [下载视频](2026/12-%E5%9C%9F%E8%B1%86%E6%97%A5%E8%AE%B0/video.mp4?raw=1) |
 
 ### 2026 年 11 月
 
 | 封面 | 作品 |
 |---|---|
-| <a href="2026/11-%E9%97%AE%E5%A4%A9/README.md"><img src="2026/11-%E9%97%AE%E5%A4%A9/cover.jpg" width="240" alt="问天封面"></a> | **[问天](2026/11-%E9%97%AE%E5%A4%A9/README.md)**<br>约 11 月中旬<br>1 分 20 秒<br>[创作记录](2026/11-%E9%97%AE%E5%A4%A9/README.md) · [打开视频](2026/11-%E9%97%AE%E5%A4%A9/video.mp4) · [下载](2026/11-%E9%97%AE%E5%A4%A9/video.mp4?raw=1) |
-| <a href="2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md"><img src="2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/cover.jpg" width="240" alt="撤销以后封面"></a> | **[撤销以后](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md)**<br>约 11 月初<br>2 分 2 秒<br>[创作记录](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md) · [打开视频](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/video.mp4) · [下载](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/video.mp4?raw=1) |
+| <a href="2026/11-%E9%97%AE%E5%A4%A9/README.md"><img src="2026/11-%E9%97%AE%E5%A4%A9/cover.jpg" width="240" alt="问天封面"></a> | **[问天](2026/11-%E9%97%AE%E5%A4%A9/README.md)**<br>约 11 月中旬<br>1 分 20 秒<br>[简介与记录](2026/11-%E9%97%AE%E5%A4%A9/README.md) · [下载视频](2026/11-%E9%97%AE%E5%A4%A9/video.mp4?raw=1) |
+| <a href="2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md"><img src="2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/cover.jpg" width="240" alt="撤销以后封面"></a> | **[撤销以后](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md)**<br>约 11 月初<br>2 分 2 秒<br>[简介与记录](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/README.md) · [下载视频](2026/11-%E6%92%A4%E9%94%80%E4%BB%A5%E5%90%8E/video.mp4?raw=1) |
 
 ### 2026 年 10 月
 
@@ -41,7 +41,7 @@
 
 | 封面 | 作品 |
 |---|---|
-| <a href="2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/README.md"><img src="2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/cover.jpg" width="240" alt="第一次 AIGC 视频尝试封面"></a> | **[第一次 AIGC 视频尝试](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/README.md)**<br>约 9 月末 — 10 月初<br>0 分 24 秒<br>[创作记录](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/README.md) · [打开视频](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/video.mp4) · [下载](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/video.mp4?raw=1) |
+| <a href="2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/README.md"><img src="2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/cover.jpg" width="240" alt="第一次 AIGC 视频尝试封面"></a> | **[第一次 AIGC 视频尝试](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/README.md)**<br>约 9 月末 — 10 月初<br>0 分 24 秒<br>[简介与记录](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/README.md) · [下载视频](2026/09-%E7%AC%AC%E4%B8%80%E6%AC%A1AIGC%E8%A7%86%E9%A2%91%E5%B0%9D%E8%AF%95/video.mp4?raw=1) |
 
 ---
 
