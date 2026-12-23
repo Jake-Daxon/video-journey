@@ -26,7 +26,7 @@ def download(clip,prefix=''):
 def render(data):
     works=data['works'];by_id={w['id']:w for w in works};result={}
     head='<!-- Generated from catalog.json. Run python scripts/build_readmes.py after editing the catalog. -->\n\n'
-    home=head+'# 视频作品与创作记录\n\nAIGC 视频作品，按创作时间从早到晚排列。\n\n'
+    home=head+'# 视频作品与创作记录\n\n视频作品，按创作时间从早到晚排列。\n\n'
     home+=f'**{len(works)} 次创作 · {sum(len(w["clips"]) for w in works)} 段视频 · 2026 年 9 月起**\n\n'
     months=list(dict.fromkeys((w['date']['year'],w['date']['month']) for w in works))
     home+=' · '.join(f'[{year}.{month:02d}](#{year}-年-{month}-月)' for year,month in months)

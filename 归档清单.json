@@ -130,5 +130,17 @@
     "audio": true,
     "role": "完整视频",
     "work": "只有一步"
+  },
+  {
+    "path": "2026/12-唐境新生/video.mp4",
+    "original_file": "唐境新生.mp4",
+    "bytes": 65590975,
+    "duration_seconds": 222.703,
+    "width": 1280,
+    "height": 720,
+    "frame_rate": "30/1",
+    "audio": true,
+    "role": "完整视频",
+    "work": "唐境新生"
   }
 ]

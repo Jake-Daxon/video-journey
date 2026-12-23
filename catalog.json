@@ -376,6 +376,45 @@
           "fps": "30/1"
         }
       ]
+    },
+    {
+      "title": "唐境新生",
+      "folder": "2026/12-唐境新生",
+      "category": "展馆导览",
+      "description": "跟随旁白游览唐卡数字展馆，依次展示画作鉴赏、绘制与装裱工艺，以及可旋转的立体展品。结尾转入山水环绕的沉浸场景。",
+      "note": "首次以旁白为起点安排镜头，让画面对应讲述的内容。此前一直想尝试按音乐制作视频，这次先从旁白与画面的配合入手。",
+      "milestone": "首次从旁白出发组织画面",
+      "facts": [
+        [
+          "组织方式",
+          "先有旁白，再匹配画面"
+        ]
+      ],
+      "id": "tangjing-xinsheng",
+      "date": {
+        "year": 2026,
+        "month": 12,
+        "label": "12 月下旬",
+        "estimated": true
+      },
+      "cover": "cover.jpg",
+      "clips": [
+        {
+          "id": "main",
+          "label": "完整视频",
+          "file": "video.mp4",
+          "poster": "cover.jpg",
+          "preview": "preview.gif",
+          "poster_at": 158,
+          "preview_at": 158,
+          "preview_seconds": 4,
+          "duration_seconds": 222.702993,
+          "bytes": 65590975,
+          "width": 1280,
+          "height": 720,
+          "fps": "30/1"
+        }
+      ]
     }
   ]
 }
