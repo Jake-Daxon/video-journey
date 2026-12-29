@@ -142,5 +142,41 @@
     "audio": true,
     "role": "完整视频",
     "work": "唐境新生"
+  },
+  {
+    "path": "2026/12-石凳上的小孩/video.mp4",
+    "original_file": "final-stone-bench-child-v2.mp4",
+    "bytes": 2690882,
+    "duration_seconds": 10.0,
+    "width": 1280,
+    "height": 720,
+    "frame_rate": "24/1",
+    "audio": true,
+    "role": "完整视频",
+    "work": "石凳上的小孩"
+  },
+  {
+    "path": "2026/12-街边理发摊/video.mp4",
+    "original_file": "final-street-barber.mp4",
+    "bytes": 2801297,
+    "duration_seconds": 10.0,
+    "width": 1280,
+    "height": 720,
+    "frame_rate": "24/1",
+    "audio": true,
+    "role": "完整视频",
+    "work": "街边理发摊"
+  },
+  {
+    "path": "2026/12-停电蜡烛/video.mp4",
+    "original_file": "final-power-outage-candle-v2.mp4",
+    "bytes": 1838642,
+    "duration_seconds": 10.0,
+    "width": 1280,
+    "height": 720,
+    "frame_rate": "24/1",
+    "audio": true,
+    "role": "完整视频",
+    "work": "停电蜡烛"
   }
 ]
